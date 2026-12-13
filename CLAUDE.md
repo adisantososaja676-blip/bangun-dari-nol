@@ -70,7 +70,7 @@ python3 tools/sfx.py episodes/<ep>         # sintesis 24 jenis bunyi + campur na
 
 `tools/render.mjs` otomatis memakai `mix.wav` kalau ada. Butuh `pip install numpy scipy`. `mix.wav`/`sfx.wav` tidak di-commit (bisa dibuat ulang).
 
-TTS catatan sesi 6: KIE gagal ("Internal Error") kalau `stability/similarity_boost/style` ikut dikirim; ep. 09 dibuat tanpa parameter itu (suara Chris, speed 1.1).
+TTS catatan sesi 6: KIE gagal ("Internal Error") kalau `stability/similarity_boost/style` ikut dikirim; `tools/tts.mjs` sekarang hanya mengirim `voice` + `speed`.
 
 ## Engine (ringkas)
 

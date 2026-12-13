@@ -7,9 +7,6 @@
     "model": "elevenlabs/text-to-speech-multilingual-v2",
     "voice": "iP95p4xoKVk53GoZ742B",
     "voiceName": "Chris",
-    "speed": 1.1,
-    "stability": 0.45,
-    "similarity_boost": 0.75,
-    "style": 0.15
+    "speed": 1.1
   }
 }

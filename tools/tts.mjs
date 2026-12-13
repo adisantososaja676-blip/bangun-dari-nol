@@ -27,7 +27,8 @@ const api = 'https://api.kie.ai/api/v1/jobs';
 const headers = { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' };
 const res = await fetch(`${api}/createTask`, {
   method: 'POST', headers,
-  body: JSON.stringify({ model: cfg.model, input: { text, voice: cfg.voice, speed: cfg.speed, stability: cfg.stability, similarity_boost: cfg.similarity_boost, style: cfg.style } }),
+  // stability/similarity_boost/style tidak dikirim: KIE "Internal Error" (sesi 6)
+  body: JSON.stringify({ model: cfg.model, input: { text, voice: cfg.voice, speed: cfg.speed } }),
 }).then((r) => r.json());
 if (res.code !== 200) { console.error(res); process.exit(1); }
 const taskId = res.data.taskId;
