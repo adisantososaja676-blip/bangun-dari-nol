@@ -59,6 +59,19 @@ KIE_API_KEY=<key pemilik> NODE_USE_ENV_PROXY=1 node tools/tts.mjs episodes/<ep> 
 
 Animasi otomatis ikut waktu suara karena adegan diikat ke id baris naskah.
 
+### Efek suara (mulai ep. 09)
+
+KIE tidak punya model efek suara untuk akun ini, jadi efek dibuat sintetis (gratis, deterministik):
+
+```bash
+node episodes/<ep>/sfx.mjs                 # jadwal bunyi dari timing.json (rumus waktu sama dengan scene.js) → sfx.json
+python3 tools/sfx.py episodes/<ep>         # sintesis 24 jenis bunyi + campur narasi → mix.wav (efek diredam saat narasi)
+```
+
+`tools/render.mjs` otomatis memakai `mix.wav` kalau ada. Butuh `pip install numpy scipy`. `mix.wav`/`sfx.wav` tidak di-commit (bisa dibuat ulang).
+
+TTS catatan sesi 6: KIE gagal ("Internal Error") kalau `stability/similarity_boost/style` ikut dikirim; ep. 09 dibuat tanpa parameter itu (suara Chris, speed 1.1).
+
 ## Engine (ringkas)
 
 - `engine/house.js`: rumah Pak Bero (`createHouse`, retak `setCrack`). `engine/soil.js`: diorama potongan tanah (`buildDiorama`).
@@ -68,6 +81,10 @@ Animasi otomatis ikut waktu suara karena adegan diikat ke id baris naskah.
 - `engine/train.js` (`createTrain`): lokomotif + gerbong di rel sumbu x, `place(xFront,{yAt,zAt,bob,roll})`.
 - `engine/tower.js` (`createTower`): gedung rangka baja per lantai, goyangan geser `update({sx,sz,...})`, pengaku silang, inti beton, kaca kotak/bertangga.
 - `engine/overlay.js`: subtitle per kata, label 3D→2D, kartu, watermark.
+- `engine/tunnel.js`: gunung potongan + terowongan (`buildMountain`, profil `horse`/`circle`), cincin segmen (`createRing`), partikel debu (`makeParticles`), sorot lampu (`makeBeam`), guncang kamera (`shake`).
+- `engine/tbm.js` (`createTBM`): mesin bor terowongan (kepala berputar, perisai, dongkrak, lengan pemasang segmen, ban berjalan).
+- `engine/post.js` (`enablePost(kit, {...})`): efek sinematik opt-in: tone mapping ACES, bloom, grading warna, vignette, butiran. (AO/GTAO dimatikan: muncul kotak hitam di SwiftShader.) Panggil `kit.post?.setTime(t)` di `update`.
+- `engine/overlay.js` juga menerima `state.wipe` (0 tertutup → 1 terbuka, transisi lingkaran) & `state.flash` (kilat putih).
 - `engine/main.js`: memuat episode & `window.renderAt(t)`.
 - **Aturan emas:** `update(t)` harus fungsi murni dari waktu `t` (tanpa state yang menumpuk) supaya render frame-per-frame deterministik.
 - Render memakai Chromium headless (SwiftShader). ±2–4 frame/detik di scale 1.

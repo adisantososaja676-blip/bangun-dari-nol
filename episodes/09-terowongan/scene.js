@@ -14,6 +14,7 @@ import {
   ROCK, HORSE, CIRC, profileAt, profilePath, buildMountain, createRing, makeParticles, makeBeam, shake,
   strataTexture, texturedShape, rockTexture,
 } from '/engine/tunnel.js';
+import { enablePost } from '/engine/post.js';
 
 const BX = 150, DX = 300;
 const BRICK = ['#b5532f', '#a84a2b', '#c0613a', '#9e4527', '#b85b36'];
@@ -28,6 +29,7 @@ export function build(kit, T) {
   const RT = Array.from({ length: 4000 }, () => R());
   const rt = (i) => RT[((i % 4000) + 4000) % 4000];
   const hemi = scene.children.find((o) => o.isHemisphereLight);
+  if (!location.search.includes('nopost')) enablePost(kit, { ao: false, bloom: { strength: 0.7, radius: 0.5, threshold: 1.0 }, exposure: 1.0, grade: { uVig: 0.38, uSat: 1.15, uCon: 1.1, uWarm: 0.05 } });
 
   // ================= lokasi =================
   const fieldA = buildField(kit, { seed: 91, plot: 0, clear: { x0: -16, x1: 16, z0: -34, z1: 34 } });
@@ -41,7 +43,7 @@ export function build(kit, T) {
 
   // ---------- lampu dalam terowongan ----------
   const PL = [0, 1, 2].map(() => { const l = new THREE.PointLight('#ffb866', 0, 7, 1.6); scene.add(l); return l; });
-  const bulbMat = mat('#fff1c9', { emissive: '#ffcf7a', emissiveIntensity: 0 });
+  const bulbMat = mat('#fff1c9', { emissive: '#ffcf7a', emissiveIntensity: 0, toneMapped: false });
   const bulbs = PL.map(() => { const b = mesh(new THREE.SphereGeometry(0.08, 10, 8), bulbMat, { shadow: false }); scene.add(b); return b; });
   const beams = PL.map(() => { const c = makeBeam(2.1, 1.0); scene.add(c); return c; });
 
@@ -280,7 +282,13 @@ export function build(kit, T) {
       const st = { labels: [], subTop: 0.73 };
       dI = 0; dust.clear(); motes.clear(); spray.clear(); drips.clear(); glowP.clear();
       cameraAt(cam, t, camera);
+      kit.post?.setTime(t);
       const [sx, sy] = shake(t, shakes); camera.position.x += sx; camera.position.y += sy;
+      // kamera "dipegang tangan": goyang halus + hentakan zoom saat benturan
+      camera.position.x += Math.sin(t * 0.9) * 0.03 + Math.sin(t * 2.3 + 1) * 0.012;
+      camera.position.y += Math.sin(t * 1.3 + 2) * 0.025;
+      let punch = 0; for (const { t0, a: A } of shakes) { const d = t - t0; if (d > 0 && d < 1.2) punch += A * 28 * Math.exp(-d * 5) * Math.min(1, d * 20); }
+      if (punch) { camera.fov -= punch; camera.updateProjectionMatrix(); }
       // ---- shot ----
       const shot = t < s('intro') ? 'hook' : t < s('kayu') ? 'dig' : t < s('bata') ? 'timber' : t < s('semprot') ? 'brick' : t < s('ambrol') ? 'shot'
         : t < s('tbm') ? 'mud' : t < at('tbm', 0.52) ? 'tbmB' : t < s('berdiri') ? 'tbmA' : t < s('fakta') ? 'breakB' : t < s('outro') ? 'alps' : 'outro';

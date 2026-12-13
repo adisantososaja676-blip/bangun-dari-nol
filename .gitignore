@@ -2,3 +2,7 @@ node_modules/
 out/
 *.log
 episodes/*/audio-asli.mp3
+
+# hasil tools/sfx.py (bisa dibuat ulang)
+episodes/*/mix.wav
+episodes/*/sfx.wav
