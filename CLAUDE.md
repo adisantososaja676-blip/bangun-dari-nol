@@ -94,7 +94,7 @@ TTS catatan sesi 6: KIE gagal ("Internal Error") kalau `stability/similarity_boo
 1. Salin `episodes/01-bendungan` → `episodes/NN-topik`, tulis `script.json` & `naskah.md` (rumus di `PLAN.md` §3).
 2. Tulis `scene.js` (pakai ulang kit; tambah aset baru ke `engine/` kalau bisa dipakai episode lain).
 3. Cek still di setiap baris, lalu render preview, kirim ke pemilik, buat PR.
-4. Setelah disetujui: render final + cover (`--still 4 --scale 2` → `out/NN-cover.jpg`), tulis `upload.md` (caption per platform, lihat ep. 01).
+4. Setelah disetujui: render final + cover. Cover **wajib berjudul**: `--still <t> --scale 2 --clean` lalu `node tools/cover.mjs out/<ep>-t<t>.png "Judul|*kata kunci*?" "Bisa nggak?" out/<ep>-cover.jpg` (contoh di `KONTEKS.md`). Tulis `upload.md` (caption per platform, lihat ep. 01).
 
 ## Skill tambahan (`.claude/skills/`)
 

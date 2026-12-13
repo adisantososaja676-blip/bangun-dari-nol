@@ -1,6 +1,6 @@
 # Upload Kit: Ep. 09 Terowongan
 
-File: `out/09-terowongan.mp4` (1080x1920, ±70 dtk) · Cover: `out/09-terowongan-cover.jpg` (frame t=1.2, gunung potongan + kereta keluar terowongan)
+File: `out/09-terowongan.mp4` (1080x1920, ±70 dtk) · Cover: `out/09-terowongan-cover.jpg` (frame t=1.2, gunung potongan + kereta keluar terowongan, judul "Terowongan tembus|*gunung*?" + "Bisa nggak?")
 
 ## YouTube Shorts
 

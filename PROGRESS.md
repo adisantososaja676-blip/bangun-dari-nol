@@ -45,7 +45,7 @@ _Update file ini di setiap PR. Paling baru di atas._
 | Ep. 09: upload kit + render final + cover | ✅ final 1080x1920 + cover (frame t=34.8, rel melengkung) dikirim. **Siap upload** |
 | Aset baru: kereta | ✅ `engine/train.js` (`createTrain`: lokomotif, gerbong datar & boks, `place(x,{yAt,zAt,bob,roll})`, `top(i)`) |
 | Ep. 09 Terowongan (pengganti): naskah + cek fakta + audio + animasi | ✅ `episodes/09-terowongan/` (69,5 dtk), naskah v2 disetujui ("ok"), preview v2 (dipoles) disetujui ("OK") |
-| Ep. 09 Terowongan: upload kit + render final + cover | ✅ final 1080x1920 + cover (frame t=1.2, gunung potongan + kereta keluar terowongan) dikirim. **Siap upload** |
+| Ep. 09 Terowongan: upload kit + render final + cover | ✅ final 1080x1920 + cover berjudul (frame t=1.2, "Terowongan tembus|*gunung*?") dikirim. **Siap upload** |
 | Aset baru: terowongan, TBM, efek sinematik, efek suara | ✅ `engine/tunnel.js`, `engine/tbm.js`, `engine/post.js`, wipe/flash di overlay, `tools/sfx.py` (efek suara sintetis) |
 | Ep. 10 dst | ⬜ antrean di `IDE-VIDEO.md` |
 

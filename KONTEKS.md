@@ -349,3 +349,9 @@ node tools/cover.mjs out/09-rel-kereta-t34_8.png "Bikin rel|*kereta*?" "Bisa ngg
 - Pemilik sempat protes "udah dikasih banyak skill, visualnya nggak berubah" → pilih arah **"Kartun dipoles total"**: gaya kartun Pak Bero tetap, ditambah efek sinematik (`engine/post.js`), efek suara sintetis (`tools/sfx.py`), kamera lebih hidup, transisi wipe. Ini **standar visual baru** untuk episode berikutnya.
 - Image gen tidak dipakai (semua 3D prosedural). TTS: KIE punya banyak model (ElevenLabs V3/V4, Gemini TTS, Seed Audio); tetap pakai multilingual-v2 Chris 1.1 demi konsistensi suara.
 - Saldo KIE setelah TTS ep. 09: **778,86** kredit.
+- Cover ep. 09 (sempat terkirim polos tanpa judul, pemilik protes → **selalu** pakai `tools/cover.mjs`):
+
+```bash
+node tools/render.mjs --ep 09-terowongan --still 1.2 --scale 2 --clean --port 8125
+node tools/cover.mjs out/09-terowongan-t1_2.png "Terowongan tembus|*gunung*?" "Bisa nggak?" out/09-terowongan-cover.jpg
+```
