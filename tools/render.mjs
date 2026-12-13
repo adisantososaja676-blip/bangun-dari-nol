@@ -6,7 +6,7 @@
 //   node tools/render.mjs --ep 01-bendungan --from 20 --to 30    # potongan
 //   node tools/render.mjs --serve                                # buka engine di browser (http://localhost:8123/engine/index.html?ep=01-bendungan&play=1)
 //
-// Kalau ada episodes/<ep>/audio.mp3 (atau .wav/.m4a), audio otomatis digabung.
+// Kalau ada episodes/<ep>/mix.wav (narasi + efek, dari tools/sfx.py) atau audio.mp3, audio otomatis digabung.
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -32,7 +32,7 @@ const server = http.createServer((req, res) => {
   fs.createReadStream(p).pipe(res);
 });
 await new Promise((r) => server.listen(PORT, r));
-const url = `http://localhost:${PORT}/engine/index.html?ep=${ep}&dpr=${scale}${args.clean ? '&clean=1' : ''}`;
+const url = `http://localhost:${PORT}/engine/index.html?ep=${ep}&dpr=${scale}${args.clean ? '&clean=1' : ''}${args.q ? '&' + args.q : ''}`;
 if (args.serve) { console.log(`Buka: ${url}&play=1`); await new Promise(() => {}); }
 
 const { chromium } = require('playwright');
@@ -56,7 +56,7 @@ if (args.still) {
   }
 } else {
   const from = Number(args.from ?? 0), to = Math.min(Number(args.to ?? duration), duration);
-  const audio = ['mp3', 'wav', 'm4a'].map((x) => path.join(ROOT, 'episodes', ep, `audio.${x}`)).find((f) => fs.existsSync(f));
+  const audio = ['mix.wav', 'audio.mp3', 'audio.wav', 'audio.m4a'].map((x) => path.join(ROOT, 'episodes', ep, x)).find((f) => fs.existsSync(f)); // mix.wav = narasi + efek (tools/sfx.py)
   const out = path.join(outDir, `${ep}${scale >= 2 ? '' : '-preview'}${args.from || args.to ? `-${from}-${to}` : ''}.mp4`);
   const ff = spawn('ffmpeg', [
     '-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-i', '-',

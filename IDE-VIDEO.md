@@ -9,10 +9,10 @@ Semua mengikuti rumus: coba → "Masalahnya, …" → perbaiki → berdiri.
 | 3 | Gedung pencakar langit melawan angin | Peredam massa (tuned mass damper) |
 | 4 | Jalan raya | Tanah → becek → batu → aspal → drainase. **Dikerjakan jadi ep. 05** |
 | 5 | Pondasi di tanah lembek | Tiang pancang, kasus Jakarta |
-| 6 | Terowongan menembus gunung | |
+| 6 | Terowongan menembus gunung | **Dikerjakan jadi ep. 09** (ganti Rel kereta) |
 | 7 | Terowongan bawah laut | |
 | 8 | Tanggul laut penahan rob | |
-| 9 | Rel kereta | Kenapa ada celah sambungan |
+| 9 | Rel kereta | Kenapa ada celah sambungan. Sudah diproduksi lalu **dibatalkan** (arsip `episodes/x-rel-kereta`) |
 | 10 | Rumah panggung | |
 | 11 | Jembatan lengkung | **Request penonton** (komentar YT ep. 01 "Buat jembatan") → dikerjakan jadi ep. 04 |
 | 12 | Dermaga dan pemecah gelombang | |

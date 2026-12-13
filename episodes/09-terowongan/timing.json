@@ -1,0 +1,1076 @@
+{
+ "id": "09-terowongan",
+ "source": "audio-silence",
+ "duration": 69.53,
+ "lines": [
+  {
+   "id": "hook",
+   "words": [
+    {
+     "w": "Bikin",
+     "color": null,
+     "start": 0,
+     "end": 0.261
+    },
+    {
+     "w": "terowongan",
+     "color": "y",
+     "start": 0.261,
+     "end": 0.716
+    },
+    {
+     "w": "tembus",
+     "color": null,
+     "start": 0.716,
+     "end": 1.016
+    },
+    {
+     "w": "gunung,",
+     "color": null,
+     "start": 1.016,
+     "end": 1.316
+    },
+    {
+     "w": "bisa",
+     "color": null,
+     "start": 1.465,
+     "end": 1.687
+    },
+    {
+     "w": "nggak?",
+     "color": null,
+     "start": 1.687,
+     "end": 1.948
+    }
+   ],
+   "start": 0,
+   "end": 2.467
+  },
+  {
+   "id": "intro",
+   "words": [
+    {
+     "w": "Pak",
+     "color": null,
+     "start": 2.467,
+     "end": 2.653
+    },
+    {
+     "w": "Bero",
+     "color": null,
+     "start": 2.653,
+     "end": 2.879
+    },
+    {
+     "w": "langsung",
+     "color": null,
+     "start": 2.879,
+     "end": 3.264
+    },
+    {
+     "w": "gali",
+     "color": null,
+     "start": 3.264,
+     "end": 3.49
+    },
+    {
+     "w": "bukitnya",
+     "color": null,
+     "start": 3.49,
+     "end": 3.875
+    },
+    {
+     "w": "pakai",
+     "color": null,
+     "start": 3.875,
+     "end": 4.14
+    },
+    {
+     "w": "sekop.",
+     "color": null,
+     "start": 4.14,
+     "end": 4.406
+    }
+   ],
+   "start": 2.467,
+   "end": 4.906
+  },
+  {
+   "id": "runtuh",
+   "words": [
+    {
+     "w": "Masalahnya,",
+     "color": null,
+     "start": 4.906,
+     "end": 5.421
+    },
+    {
+     "w": "di",
+     "color": null,
+     "start": 5.797,
+     "end": 5.953
+    },
+    {
+     "w": "atas",
+     "color": null,
+     "start": 5.953,
+     "end": 6.194
+    },
+    {
+     "w": "lubang",
+     "color": null,
+     "start": 6.194,
+     "end": 6.519
+    },
+    {
+     "w": "itu",
+     "color": null,
+     "start": 6.519,
+     "end": 6.717
+    },
+    {
+     "w": "ada",
+     "color": null,
+     "start": 6.717,
+     "end": 6.915
+    },
+    {
+     "w": "berton-ton",
+     "color": null,
+     "start": 6.915,
+     "end": 7.367
+    },
+    {
+     "w": "tanah.",
+     "color": null,
+     "start": 7.367,
+     "end": 7.65
+    },
+    {
+     "w": "Atapnya",
+     "color": null,
+     "start": 8.166,
+     "end": 8.523
+    },
+    {
+     "w": "runtuh.",
+     "color": "r",
+     "start": 8.523,
+     "end": 8.84
+    }
+   ],
+   "start": 4.906,
+   "end": 9.343
+  },
+  {
+   "id": "kayu",
+   "words": [
+    {
+     "w": "Jadi",
+     "color": null,
+     "start": 9.343,
+     "end": 9.607
+    },
+    {
+     "w": "lubangnya",
+     "color": null,
+     "start": 9.607,
+     "end": 10.101
+    },
+    {
+     "w": "ditopang",
+     "color": null,
+     "start": 10.101,
+     "end": 10.549
+    },
+    {
+     "w": "penyangga",
+     "color": "y",
+     "start": 10.549,
+     "end": 11.044
+    },
+    {
+     "w": "kayu,",
+     "color": "y",
+     "start": 11.044,
+     "end": 11.307
+    },
+    {
+     "w": "tiang",
+     "color": null,
+     "start": 11.814,
+     "end": 12.131
+    },
+    {
+     "w": "di",
+     "color": null,
+     "start": 12.131,
+     "end": 12.307
+    },
+    {
+     "w": "kiri",
+     "color": null,
+     "start": 12.307,
+     "end": 12.577
+    },
+    {
+     "w": "kanan,",
+     "color": null,
+     "start": 12.577,
+     "end": 12.895
+    },
+    {
+     "w": "balok",
+     "color": null,
+     "start": 13.276,
+     "end": 13.626
+    },
+    {
+     "w": "di",
+     "color": null,
+     "start": 13.626,
+     "end": 13.819
+    },
+    {
+     "w": "atas.",
+     "color": null,
+     "start": 13.819,
+     "end": 14.117
+    }
+   ],
+   "start": 9.343,
+   "end": 14.664
+  },
+  {
+   "id": "lapuk",
+   "words": [
+    {
+     "w": "Masalahnya,",
+     "color": null,
+     "start": 14.664,
+     "end": 15.303
+    },
+    {
+     "w": "di",
+     "color": null,
+     "start": 15.724,
+     "end": 15.87
+    },
+    {
+     "w": "dalam",
+     "color": null,
+     "start": 15.87,
+     "end": 16.135
+    },
+    {
+     "w": "gunung",
+     "color": null,
+     "start": 16.135,
+     "end": 16.439
+    },
+    {
+     "w": "itu",
+     "color": null,
+     "start": 16.439,
+     "end": 16.625
+    },
+    {
+     "w": "lembap.",
+     "color": null,
+     "start": 16.625,
+     "end": 16.929
+    },
+    {
+     "w": "Lama-lama",
+     "color": null,
+     "start": 17.429,
+     "end": 17.895
+    },
+    {
+     "w": "kayunya",
+     "color": null,
+     "start": 17.895,
+     "end": 18.313
+    },
+    {
+     "w": "lapuk,",
+     "color": "r",
+     "start": 18.313,
+     "end": 18.635
+    },
+    {
+     "w": "terus",
+     "color": null,
+     "start": 19.08,
+     "end": 19.429
+    },
+    {
+     "w": "patah",
+     "color": null,
+     "start": 19.429,
+     "end": 19.779
+    },
+    {
+     "w": "keberatan.",
+     "color": null,
+     "start": 19.779,
+     "end": 20.338
+    }
+   ],
+   "start": 14.664,
+   "end": 20.856
+  },
+  {
+   "id": "bata",
+   "words": [
+    {
+     "w": "Jadi",
+     "color": null,
+     "start": 20.856,
+     "end": 21.177
+    },
+    {
+     "w": "dindingnya",
+     "color": null,
+     "start": 21.177,
+     "end": 21.837
+    },
+    {
+     "w": "dilapis",
+     "color": null,
+     "start": 21.837,
+     "end": 22.327
+    },
+    {
+     "w": "lengkung",
+     "color": "y",
+     "start": 22.327,
+     "end": 22.874
+    },
+    {
+     "w": "bata.",
+     "color": "y",
+     "start": 22.874,
+     "end": 23.195
+    },
+    {
+     "w": "Bentuk",
+     "color": null,
+     "start": 23.716,
+     "end": 24.04
+    },
+    {
+     "w": "lengkung",
+     "color": null,
+     "start": 24.04,
+     "end": 24.449
+    },
+    {
+     "w": "nyalurin",
+     "color": null,
+     "start": 24.449,
+     "end": 24.858
+    },
+    {
+     "w": "tekanan",
+     "color": null,
+     "start": 24.858,
+     "end": 25.224
+    },
+    {
+     "w": "dari",
+     "color": null,
+     "start": 25.224,
+     "end": 25.464
+    },
+    {
+     "w": "atas",
+     "color": null,
+     "start": 25.464,
+     "end": 25.704
+    },
+    {
+     "w": "ke",
+     "color": null,
+     "start": 25.704,
+     "end": 25.86
+    },
+    {
+     "w": "kaki",
+     "color": null,
+     "start": 25.86,
+     "end": 26.101
+    },
+    {
+     "w": "dinding",
+     "color": null,
+     "start": 26.101,
+     "end": 26.467
+    },
+    {
+     "w": "di",
+     "color": null,
+     "start": 26.467,
+     "end": 26.623
+    },
+    {
+     "w": "kiri",
+     "color": null,
+     "start": 26.623,
+     "end": 26.863
+    },
+    {
+     "w": "kanan.",
+     "color": null,
+     "start": 26.863,
+     "end": 27.146
+    }
+   ],
+   "start": 20.856,
+   "end": 27.678
+  },
+  {
+   "id": "longgar",
+   "words": [
+    {
+     "w": "Masalahnya,",
+     "color": null,
+     "start": 27.678,
+     "end": 28.366
+    },
+    {
+     "w": "masang",
+     "color": null,
+     "start": 28.872,
+     "end": 29.172
+    },
+    {
+     "w": "bata",
+     "color": null,
+     "start": 29.172,
+     "end": 29.394
+    },
+    {
+     "w": "itu",
+     "color": null,
+     "start": 29.394,
+     "end": 29.577
+    },
+    {
+     "w": "lama.",
+     "color": null,
+     "start": 29.577,
+     "end": 29.799
+    },
+    {
+     "w": "Selama",
+     "color": null,
+     "start": 30.301,
+     "end": 30.63
+    },
+    {
+     "w": "nunggu,",
+     "color": null,
+     "start": 30.63,
+     "end": 30.959
+    },
+    {
+     "w": "batuan",
+     "color": null,
+     "start": 31.318,
+     "end": 31.629
+    },
+    {
+     "w": "di",
+     "color": null,
+     "start": 31.629,
+     "end": 31.779
+    },
+    {
+     "w": "atasnya",
+     "color": null,
+     "start": 31.779,
+     "end": 32.132
+    },
+    {
+     "w": "keburu",
+     "color": null,
+     "start": 32.132,
+     "end": 32.443
+    },
+    {
+     "w": "longgar",
+     "color": "r",
+     "start": 32.443,
+     "end": 32.796
+    },
+    {
+     "w": "dan",
+     "color": null,
+     "start": 32.796,
+     "end": 32.986
+    },
+    {
+     "w": "berjatuhan.",
+     "color": null,
+     "start": 32.986,
+     "end": 33.46
+    }
+   ],
+   "start": 27.678,
+   "end": 33.97
+  },
+  {
+   "id": "semprot",
+   "words": [
+    {
+     "w": "Jadi",
+     "color": null,
+     "start": 33.97,
+     "end": 34.205
+    },
+    {
+     "w": "begitu",
+     "color": null,
+     "start": 34.205,
+     "end": 34.524
+    },
+    {
+     "w": "digali,",
+     "color": null,
+     "start": 34.524,
+     "end": 34.843
+    },
+    {
+     "w": "batuannya",
+     "color": null,
+     "start": 35.27,
+     "end": 35.69
+    },
+    {
+     "w": "langsung",
+     "color": null,
+     "start": 35.69,
+     "end": 36.071
+    },
+    {
+     "w": "dilapis",
+     "color": null,
+     "start": 36.071,
+     "end": 36.413
+    },
+    {
+     "w": "beton",
+     "color": "y",
+     "start": 36.413,
+     "end": 36.676
+    },
+    {
+     "w": "semprot,",
+     "color": "y",
+     "start": 36.676,
+     "end": 37.017
+    },
+    {
+     "w": "terus",
+     "color": null,
+     "start": 37.527,
+     "end": 37.774
+    },
+    {
+     "w": "dipaku",
+     "color": null,
+     "start": 37.774,
+     "end": 38.057
+    },
+    {
+     "w": "baut",
+     "color": null,
+     "start": 38.057,
+     "end": 38.267
+    },
+    {
+     "w": "panjang.",
+     "color": null,
+     "start": 38.267,
+     "end": 38.587
+    },
+    {
+     "w": "Batuannya",
+     "color": null,
+     "start": 39.072,
+     "end": 39.499
+    },
+    {
+     "w": "sendiri",
+     "color": null,
+     "start": 39.499,
+     "end": 39.846
+    },
+    {
+     "w": "ikut",
+     "color": null,
+     "start": 39.846,
+     "end": 40.074
+    },
+    {
+     "w": "jadi",
+     "color": null,
+     "start": 40.074,
+     "end": 40.301
+    },
+    {
+     "w": "lengkung",
+     "color": null,
+     "start": 40.301,
+     "end": 40.688
+    },
+    {
+     "w": "penahan.",
+     "color": null,
+     "start": 40.688,
+     "end": 41.035
+    }
+   ],
+   "start": 33.97,
+   "end": 41.569
+  },
+  {
+   "id": "ambrol",
+   "words": [
+    {
+     "w": "Masalahnya,",
+     "color": null,
+     "start": 41.569,
+     "end": 42.056
+    },
+    {
+     "w": "kalau",
+     "color": null,
+     "start": 42.365,
+     "end": 42.619
+    },
+    {
+     "w": "ketemu",
+     "color": null,
+     "start": 42.619,
+     "end": 42.911
+    },
+    {
+     "w": "tanah",
+     "color": null,
+     "start": 42.911,
+     "end": 43.165
+    },
+    {
+     "w": "lunak",
+     "color": null,
+     "start": 43.165,
+     "end": 43.42
+    },
+    {
+     "w": "berair,",
+     "color": null,
+     "start": 43.42,
+     "end": 43.712
+    },
+    {
+     "w": "galiannya",
+     "color": null,
+     "start": 43.983,
+     "end": 44.441
+    },
+    {
+     "w": "bisa",
+     "color": null,
+     "start": 44.441,
+     "end": 44.685
+    },
+    {
+     "w": "ambrol",
+     "color": "r",
+     "start": 44.685,
+     "end": 45.015
+    },
+    {
+     "w": "sebelum",
+     "color": null,
+     "start": 45.015,
+     "end": 45.388
+    },
+    {
+     "w": "sempat",
+     "color": null,
+     "start": 45.388,
+     "end": 45.717
+    },
+    {
+     "w": "dilapis.",
+     "color": null,
+     "start": 45.717,
+     "end": 46.09
+    }
+   ],
+   "start": 41.569,
+   "end": 46.594
+  },
+  {
+   "id": "tbm",
+   "words": [
+    {
+     "w": "Jadi",
+     "color": null,
+     "start": 46.594,
+     "end": 46.847
+    },
+    {
+     "w": "dipakai",
+     "color": null,
+     "start": 46.847,
+     "end": 47.233
+    },
+    {
+     "w": "mesin",
+     "color": "y",
+     "start": 47.233,
+     "end": 47.531
+    },
+    {
+     "w": "bor",
+     "color": "y",
+     "start": 47.531,
+     "end": 47.739
+    },
+    {
+     "w": "terowongan.",
+     "color": "y",
+     "start": 47.739,
+     "end": 48.259
+    },
+    {
+     "w": "Kepalanya",
+     "color": null,
+     "start": 48.792,
+     "end": 49.27
+    },
+    {
+     "w": "muter",
+     "color": null,
+     "start": 49.27,
+     "end": 49.569
+    },
+    {
+     "w": "ngeruk",
+     "color": null,
+     "start": 49.569,
+     "end": 49.912
+    },
+    {
+     "w": "tanah",
+     "color": null,
+     "start": 49.912,
+     "end": 50.211
+    },
+    {
+     "w": "sambil",
+     "color": null,
+     "start": 50.211,
+     "end": 50.555
+    },
+    {
+     "w": "nahan",
+     "color": null,
+     "start": 50.555,
+     "end": 50.853
+    },
+    {
+     "w": "muka",
+     "color": null,
+     "start": 50.853,
+     "end": 51.108
+    },
+    {
+     "w": "galian,",
+     "color": null,
+     "start": 51.108,
+     "end": 51.451
+    },
+    {
+     "w": "badannya",
+     "color": null,
+     "start": 51.842,
+     "end": 52.214
+    },
+    {
+     "w": "nahan",
+     "color": null,
+     "start": 52.214,
+     "end": 52.471
+    },
+    {
+     "w": "dinding,",
+     "color": null,
+     "start": 52.471,
+     "end": 52.804
+    },
+    {
+     "w": "dan",
+     "color": null,
+     "start": 53.27,
+     "end": 53.46
+    },
+    {
+     "w": "di",
+     "color": null,
+     "start": 53.46,
+     "end": 53.609
+    },
+    {
+     "w": "belakangnya",
+     "color": null,
+     "start": 53.609,
+     "end": 54.122
+    },
+    {
+     "w": "langsung",
+     "color": null,
+     "start": 54.122,
+     "end": 54.513
+    },
+    {
+     "w": "dipasang",
+     "color": null,
+     "start": 54.513,
+     "end": 54.905
+    },
+    {
+     "w": "cincin",
+     "color": null,
+     "start": 54.905,
+     "end": 55.216
+    },
+    {
+     "w": "beton.",
+     "color": null,
+     "start": 55.216,
+     "end": 55.486
+    }
+   ],
+   "start": 46.594,
+   "end": 56.033
+  },
+  {
+   "id": "berdiri",
+   "words": [
+    {
+     "w": "Sekarang",
+     "color": null,
+     "start": 56.033,
+     "end": 56.42
+    },
+    {
+     "w": "terowongannya",
+     "color": null,
+     "start": 56.42,
+     "end": 57.005
+    },
+    {
+     "w": "tembus.",
+     "color": "y",
+     "start": 57.005,
+     "end": 57.312
+    }
+   ],
+   "start": 56.033,
+   "end": 57.676
+  },
+  {
+   "id": "fakta",
+   "words": [
+    {
+     "w": "Oh",
+     "color": null,
+     "start": 57.676,
+     "end": 57.787
+    },
+    {
+     "w": "iya,",
+     "color": null,
+     "start": 57.787,
+     "end": 57.926
+    },
+    {
+     "w": "terowongan",
+     "color": null,
+     "start": 58.433,
+     "end": 58.932
+    },
+    {
+     "w": "kereta",
+     "color": null,
+     "start": 58.932,
+     "end": 59.261
+    },
+    {
+     "w": "terpanjang",
+     "color": null,
+     "start": 59.261,
+     "end": 59.76
+    },
+    {
+     "w": "di",
+     "color": null,
+     "start": 59.76,
+     "end": 59.918
+    },
+    {
+     "w": "dunia",
+     "color": null,
+     "start": 59.918,
+     "end": 60.204
+    },
+    {
+     "w": "ada",
+     "color": null,
+     "start": 60.204,
+     "end": 60.405
+    },
+    {
+     "w": "di",
+     "color": null,
+     "start": 60.405,
+     "end": 60.563
+    },
+    {
+     "w": "Swiss.",
+     "color": null,
+     "start": 60.563,
+     "end": 60.849
+    },
+    {
+     "w": "Panjangnya",
+     "color": null,
+     "start": 61.368,
+     "end": 61.907
+    },
+    {
+     "w": "57",
+     "color": null,
+     "start": 61.907,
+     "end": 62.262
+    },
+    {
+     "w": "kilometer",
+     "color": null,
+     "start": 62.262,
+     "end": 62.755
+    },
+    {
+     "w": "nembus",
+     "color": null,
+     "start": 62.755,
+     "end": 63.11
+    },
+    {
+     "w": "Pegunungan",
+     "color": null,
+     "start": 63.11,
+     "end": 63.649
+    },
+    {
+     "w": "Alpen,",
+     "color": null,
+     "start": 63.649,
+     "end": 63.958
+    },
+    {
+     "w": "dan",
+     "color": null,
+     "start": 64.318,
+     "end": 64.493
+    },
+    {
+     "w": "dibangun",
+     "color": null,
+     "start": 64.493,
+     "end": 64.854
+    },
+    {
+     "w": "selama",
+     "color": null,
+     "start": 64.854,
+     "end": 65.14
+    },
+    {
+     "w": "17",
+     "color": null,
+     "start": 65.14,
+     "end": 65.427
+    },
+    {
+     "w": "tahun.",
+     "color": null,
+     "start": 65.427,
+     "end": 65.676
+    }
+   ],
+   "start": 57.676,
+   "end": 66.192
+  },
+  {
+   "id": "outro",
+   "words": [
+    {
+     "w": "Habis",
+     "color": null,
+     "start": 66.192,
+     "end": 66.437
+    },
+    {
+     "w": "ini,",
+     "color": null,
+     "start": 66.437,
+     "end": 66.61
+    },
+    {
+     "w": "Pak",
+     "color": null,
+     "start": 66.75,
+     "end": 66.923
+    },
+    {
+     "w": "Bero",
+     "color": null,
+     "start": 66.923,
+     "end": 67.132
+    },
+    {
+     "w": "bangun",
+     "color": null,
+     "start": 67.132,
+     "end": 67.414
+    },
+    {
+     "w": "apa",
+     "color": null,
+     "start": 67.414,
+     "end": 67.587
+    },
+    {
+     "w": "lagi",
+     "color": null,
+     "start": 67.587,
+     "end": 67.796
+    },
+    {
+     "w": "ya?",
+     "color": null,
+     "start": 67.796,
+     "end": 67.931
+    }
+   ],
+   "start": 66.192,
+   "end": 69.53
+  }
+ ]
+}

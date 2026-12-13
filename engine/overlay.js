@@ -19,11 +19,13 @@ export function createOverlay(root, timing, brand) {
   root.innerHTML = `
     <div class="wm"><span class="wm-av">${brand.avatar ?? 'B'}</span><span>${brand.handle}</span></div>
     <div class="dim"></div>
+    <div class="flash"></div>
+    <div class="wipe"></div>
     <div class="labels"></div>
     <div class="card"></div>
     <div class="sub"></div>`;
   const $ = (s) => root.querySelector(s);
-  const subEl = $('.sub'), labelsEl = $('.labels'), cardEl = $('.card'), dimEl = $('.dim');
+  const subEl = $('.sub'), labelsEl = $('.labels'), cardEl = $('.card'), dimEl = $('.dim'), wipeEl = $('.wipe'), flashEl = $('.flash');
 
   const chunks = timing.lines.flatMap((l) => chunkLine(l.words));
   let lastChunk = -1, lastCard = null;
@@ -87,6 +89,15 @@ export function createOverlay(root, timing, brand) {
     cardEl.style.opacity = card ? (card.alpha ?? 1) : 0;
     cardEl.style.top = (card?.top ?? 0.2) * 100 + '%';
     dimEl.style.opacity = state.dim ?? 0;
+    // --- transisi lingkaran (wipe: 0 = tertutup penuh, 1 = terbuka) & kilat putih ---
+    const wp = state.wipe ?? 1;
+    if (wp >= 1) wipeEl.style.display = 'none';
+    else {
+      const r = Math.max(0, wp) * Math.hypot(W, H) * 0.5;
+      wipeEl.style.display = 'block';
+      wipeEl.style.background = `radial-gradient(circle at 50% 45%, rgba(13,27,34,0) ${r}px, #0d1b22 ${r + 1.5}px)`;
+    }
+    flashEl.style.opacity = state.flash ?? 0;
   }
   return { update };
 }

@@ -37,20 +37,23 @@ _Update file ini di setiap PR. Paling baru di atas._
 | Ep. 06 Kolam renang (request penonton): naskah + cek fakta + audio + animasi | ✅ `episodes/06-kolam-renang/` (79,3 dtk), naskah & preview disetujui ("ok") |
 | Ep. 06: upload kit + render final + cover | ✅ final 1080x1920 + cover (frame t=1.2, kolam biru + pelampung) dikirim. **Siap upload** |
 | Ep. 07 Gedung vs angin: naskah + cek fakta + audio + animasi | ✅ `episodes/07-gedung-angin/` (79,7 dtk), naskah disetujui ("OK"), preview dikirim |
-| Ep. 07: upload kit + render final + cover | ✅ final 1080x1920 (50 MB) + cover (frame t=26.5, rangka melengkung kena angin) dikirim. **Siap upload** |
+| Ep. 07: upload kit + render final + cover | ✅ final 1080x1920 (50 MB) + cover (frame t=26.5, rangka melengkung kena angin) dikirim. **TAYANG** |
 | Aset baru: gedung rangka baja bergoyang | ✅ `engine/tower.js` (`createTower`: rangka, pengaku silang, inti beton, kaca kotak/bertangga, goyangan geser per lantai) |
 | Ep. 08 Candi tanpa semen: naskah + cek fakta + audio + animasi | ✅ `episodes/08-candi/` (73,7 dtk), naskah disetujui ("OK"), preview dikirim |
-| Ep. 08: upload kit + render final + cover | ✅ final 1080x1920 + cover (frame t=1.5, candi 3 teras + gapura) dikirim. **Siap upload** |
-| Ep. 09 Rel kereta: naskah + cek fakta + audio + animasi | ✅ `episodes/09-rel-kereta/` (72,5 dtk), naskah disetujui ("ok"), preview dikirim |
+| Ep. 08: upload kit + render final + cover | ✅ final 1080x1920 + cover (frame t=1.5, candi 3 teras + gapura) dikirim. **TAYANG** |
+| ~~Ep. 09 Rel kereta~~ **BATAL** (sesi 6, diarsip `episodes/x-rel-kereta`): naskah + cek fakta + audio + animasi | ✅ `episodes/09-rel-kereta/` (72,5 dtk), naskah disetujui ("ok"), preview dikirim |
 | Ep. 09: upload kit + render final + cover | ✅ final 1080x1920 + cover (frame t=34.8, rel melengkung) dikirim. **Siap upload** |
 | Aset baru: kereta | ✅ `engine/train.js` (`createTrain`: lokomotif, gerbong datar & boks, `place(x,{yAt,zAt,bob,roll})`, `top(i)`) |
+| Ep. 09 Terowongan (pengganti): naskah + cek fakta + audio + animasi | ✅ `episodes/09-terowongan/` (69,5 dtk), naskah v2 disetujui ("ok"), preview v2 (dipoles) disetujui ("OK") |
+| Ep. 09 Terowongan: upload kit + render final + cover | ✅ final 1080x1920 + cover (frame t=1.2, gunung potongan + kereta keluar terowongan) dikirim. **Siap upload** |
+| Aset baru: terowongan, TBM, efek sinematik, efek suara | ✅ `engine/tunnel.js`, `engine/tbm.js`, `engine/post.js`, wipe/flash di overlay, `tools/sfx.py` (efek suara sintetis) |
 | Ep. 10 dst | ⬜ antrean di `IDE-VIDEO.md` |
 
 ## Langkah berikutnya
 
 > **Serah-terima sesi 5:** lihat bagian "Serah-terima akhir sesi 5" di paling bawah `KONTEKS.md` (alur kerja, saldo KIE, jebakan teknis).
 
-> Jadwal target: **posting harian** jam 18.00–19.00 WIB. Ep. 01–06 sudah tayang (dikonfirmasi pemilik, sesi 5). **Stok siap upload: ep. 07, 08, 09** (sesi 5).
+> Jadwal target: **posting harian** jam 18.00–19.00 WIB. Ep. 01–08 sudah tayang (dikonfirmasi pemilik, sesi 6, 13 Des 2026). **Stok siap upload: ep. 09 Terowongan.** Ep. 09 Rel kereta dibatalkan pemilik (diarsip).
 
 1. ✅ Ep. 02 & 03 sudah diunggah pemilik.
 2. ✅ Komentar request "Buat jembatan" dibalas. Nama penonton **tidak** ditampilkan di video.
@@ -61,7 +64,8 @@ _Update file ini di setiap PR. Paling baru di atas._
    ✅ Ep. 07 Gedung vs angin diproduksi (sesi 5).
    ✅ Ep. 08 Candi tanpa semen diproduksi (sesi 5).
    ✅ Ep. 09 Rel kereta diproduksi (sesi 5, tanpa request penonton).
-   **Claude:** ep. 10: cek request penonton dulu; cadangan: Terowongan, Kapal besi mengapung, Tower crane.
+   ✅ Ep. 09 Terowongan diproduksi ulang (sesi 6) menggantikan Rel kereta.
+   **Claude:** ep. 10: cek request penonton dulu; cadangan: Kapal besi mengapung, Tower crane. Pakai standar visual ep. 09 (`enablePost`, efek suara, kamera hidup, wipe).
 7. **Pemilik:** kabari handle YouTube final, lalu catat di `KONTEKS.md`.
 8. Setelah 12 video: evaluasi (retensi 3 dtk, % ditonton, komentar).
 
@@ -77,6 +81,17 @@ _Update file ini di setiap PR. Paling baru di atas._
 - Narasi dibaca satu tarikan; bagian Situ Gintung belum dibuat lebih pelan (TTS satu task). Bisa dipecah jadi beberapa task kalau perlu.
 
 ## Log
+
+### 2026-12-13: Ep. 09 Terowongan (naskah → final, sesi 6)
+- Naskah v2 setelah review subagent (bata→"longgar" bukan "merembes"; TBM nahan muka galian). TTS KIE 24 kredit (sisa **778,86**): **gagal kalau stability/similarity_boost/style dikirim**, berhasil tanpa itu. 73,1 → 68,4 dtk (trim-pauses), timing 69,5 dtk.
+- Aset: gunung potongan + terowongan (`tunnel.js`), TBM (`tbm.js`). Lokasi A gunung potongan (kayu/bata/beton semprot/lumpur), B potongan samping TBM, D Alpen.
+- Feedback pemilik "visualnya nggak berubah" → dipilih "Kartun dipoles total": `post.js` (bloom, grading, vignette, butiran), 109 efek suara sintetis diredam di bawah narasi (`sfx.mjs` + `tools/sfx.py` → `mix.wav`), kamera handheld + guncang/zoom saat benturan, transisi wipe + flash. Motion blur **belum** (render ±4x lebih lama).
+- Preview v2 disetujui ("OK") → final 1080x1920 + cover t=1.2 + `upload.md`.
+
+### 2026-12-13: Skill tambahan (sesi 6)
+- Dipasang di `.claude/skills/`: `motion-design-studio` (unggahan pemilik) + 14 skill `remotion-*` dari `remotion-dev/skills`. Library lain dari daftar pemilik (motion-canvas, manim, lottie-web, konva, blender, dll.) **tidak** dipasang: bukan skill, pasang per kebutuhan.
+- Status dari pemilik: terakhir diposting ep. 08 (ep. 01–08 tayang).
+- Ep. 09 Rel kereta **dibatalkan** pemilik → diarsip ke `episodes/x-rel-kereta`. Ep. 09 baru: **Terowongan**; naskah + cek fakta ditulis, pemilik minta visual lebih bagus dari sebelumnya.
 
 ### 2026-11-28: Serah-terima sesi 5
 - PR #7 (ep. 09) di-merge atas permintaan pemilik (sesi akan dihapus). Catatan serah-terima lengkap di `KONTEKS.md`. Stok siap upload: ep. 07, 08, 09.
