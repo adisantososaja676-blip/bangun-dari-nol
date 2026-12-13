@@ -78,3 +78,8 @@ Animasi otomatis ikut waktu suara karena adegan diikat ke id baris naskah.
 2. Tulis `scene.js` (pakai ulang kit; tambah aset baru ke `engine/` kalau bisa dipakai episode lain).
 3. Cek still di setiap baris, lalu render preview, kirim ke pemilik, buat PR.
 4. Setelah disetujui: render final + cover (`--still 4 --scale 2` → `out/NN-cover.jpg`), tulis `upload.md` (caption per platform, lihat ep. 01).
+
+## Skill tambahan (`.claude/skills/`)
+
+- `motion-design-studio`: panduan timing, kurva, suara, dan cek ekspor video pendek (contoh di `scripts/` pakai Python + skia-python).
+- `remotion-*` (dari `remotion-dev/skills`): praktik terbaik Remotion (React → video). Pipeline kita **tidak** memakai Remotion; dipakai hanya kalau suatu saat pindah/menambah alat.
