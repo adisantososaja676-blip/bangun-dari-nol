@@ -343,5 +343,6 @@ node tools/cover.mjs out/09-rel-kereta-t34_8.png "Bikin rel|*kereta*?" "Bisa ngg
 
 ## Update sesi 6 (13 Des 2026)
 
-- Ep. 01–08 **tayang**. Ep. 09 Rel kereta siap upload (stok tinggal 1).
+- Ep. 01–08 **tayang**. Ep. 09 Rel kereta **dibatalkan** (tidak diposting, diarsip `episodes/x-rel-kereta`). Ep. 09 baru = Terowongan.
+- Pemilik: "pastikan visualnya lebih bagus dari sebelumnya". Kalau butuh image gen lain, bilang ke pemilik.
 - Skill tambahan di `.claude/skills/` (PR #8).
