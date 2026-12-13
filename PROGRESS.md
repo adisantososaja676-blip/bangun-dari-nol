@@ -78,6 +78,10 @@ _Update file ini di setiap PR. Paling baru di atas._
 
 ## Log
 
+### 2026-12-13: Skill tambahan (sesi 6)
+- Dipasang di `.claude/skills/`: `motion-design-studio` (unggahan pemilik) + 14 skill `remotion-*` dari `remotion-dev/skills`. Library lain dari daftar pemilik (motion-canvas, manim, lottie-web, konva, blender, dll.) **tidak** dipasang: bukan skill, pasang per kebutuhan.
+- Ep. 10 belum dimulai.
+
 ### 2026-11-28: Serah-terima sesi 5
 - PR #7 (ep. 09) di-merge atas permintaan pemilik (sesi akan dihapus). Catatan serah-terima lengkap di `KONTEKS.md`. Stok siap upload: ep. 07, 08, 09.
 
