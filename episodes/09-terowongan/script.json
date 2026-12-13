@@ -3,18 +3,57 @@
   "title": "Bikin terowongan tembus gunung, bisa nggak?",
   "notes": "Penanda teks: *kata* = kuning (istilah), !kata! = merah (kegagalan). Hapus penanda saat generate TTS.",
   "lines": [
-    { "id": "hook", "text": "Bikin *terowongan* tembus gunung, bisa nggak?" },
-    { "id": "intro", "text": "Pak Bero langsung gali bukitnya pakai sekop." },
-    { "id": "runtuh", "text": "Masalahnya, di atas lubang itu ada berton-ton tanah. Atapnya !runtuh!." },
-    { "id": "kayu", "text": "Jadi lubangnya ditopang *penyangga kayu*, tiang di kiri kanan, balok di atas." },
-    { "id": "lapuk", "text": "Masalahnya, di dalam gunung itu lembap. Lama-lama kayunya !lapuk!, terus patah ketekan." },
-    { "id": "bata", "text": "Jadi dindingnya dilapis *lengkung bata*. Bentuk lengkung bikin tekanan dari atas disalurkan ke samping." },
-    { "id": "rembes", "text": "Masalahnya, air tanah nyari jalan lewat celah bata. Dindingnya !merembes! dan pelan-pelan rusak." },
-    { "id": "semprot", "text": "Jadi begitu digali, batuannya langsung disemprot *beton semprot*, terus dipaku baut panjang. Batuannya sendiri ikut jadi lengkung penahan." },
-    { "id": "ambrol", "text": "Masalahnya, kalau ketemu tanah lunak berair, galiannya keburu !ambrol! sebelum sempat disemprot." },
-    { "id": "tbm", "text": "Jadi dipakai *mesin bor terowongan*. Kepalanya muter ngeruk tanah, badannya nahan dinding, dan di belakangnya langsung dipasang cincin beton." },
-    { "id": "berdiri", "text": "Sekarang terowongannya *tembus*." },
-    { "id": "fakta", "text": "Oh iya, terowongan kereta terpanjang di dunia ada di Swiss. Panjangnya 57 kilometer nembus Pegunungan Alpen, dan bikinnya 17 tahun." },
-    { "id": "outro", "text": "Habis ini, Pak Bero bangun apa lagi ya?" }
+    {
+      "id": "hook",
+      "text": "Bikin *terowongan* tembus gunung, bisa nggak?"
+    },
+    {
+      "id": "intro",
+      "text": "Pak Bero langsung gali bukitnya pakai sekop."
+    },
+    {
+      "id": "runtuh",
+      "text": "Masalahnya, di atas lubang itu ada berton-ton tanah. Atapnya !runtuh!."
+    },
+    {
+      "id": "kayu",
+      "text": "Jadi lubangnya ditopang *penyangga kayu*, tiang di kiri kanan, balok di atas."
+    },
+    {
+      "id": "lapuk",
+      "text": "Masalahnya, di dalam gunung itu lembap. Lama-lama kayunya !lapuk!, terus patah keberatan."
+    },
+    {
+      "id": "bata",
+      "text": "Jadi dindingnya dilapis *lengkung bata*. Bentuk lengkung nyalurin tekanan dari atas ke kaki dinding di kiri kanan."
+    },
+    {
+      "id": "longgar",
+      "text": "Masalahnya, masang bata itu lama. Selama nunggu, batuan di atasnya keburu !longgar! dan berjatuhan."
+    },
+    {
+      "id": "semprot",
+      "text": "Jadi begitu digali, batuannya langsung dilapis *beton semprot*, terus dipaku baut panjang. Batuannya sendiri ikut jadi lengkung penahan."
+    },
+    {
+      "id": "ambrol",
+      "text": "Masalahnya, kalau ketemu tanah lunak berair, galiannya bisa !ambrol! sebelum sempat dilapis."
+    },
+    {
+      "id": "tbm",
+      "text": "Jadi dipakai *mesin bor terowongan*. Kepalanya muter ngeruk tanah sambil nahan muka galian, badannya nahan dinding, dan di belakangnya langsung dipasang cincin beton."
+    },
+    {
+      "id": "berdiri",
+      "text": "Sekarang terowongannya *tembus*."
+    },
+    {
+      "id": "fakta",
+      "text": "Oh iya, terowongan kereta terpanjang di dunia ada di Swiss. Panjangnya 57 kilometer nembus Pegunungan Alpen, dan dibangun selama 17 tahun."
+    },
+    {
+      "id": "outro",
+      "text": "Habis ini, Pak Bero bangun apa lagi ya?"
+    }
   ]
 }
