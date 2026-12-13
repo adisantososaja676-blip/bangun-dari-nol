@@ -37,10 +37,10 @@ _Update file ini di setiap PR. Paling baru di atas._
 | Ep. 06 Kolam renang (request penonton): naskah + cek fakta + audio + animasi | ✅ `episodes/06-kolam-renang/` (79,3 dtk), naskah & preview disetujui ("ok") |
 | Ep. 06: upload kit + render final + cover | ✅ final 1080x1920 + cover (frame t=1.2, kolam biru + pelampung) dikirim. **Siap upload** |
 | Ep. 07 Gedung vs angin: naskah + cek fakta + audio + animasi | ✅ `episodes/07-gedung-angin/` (79,7 dtk), naskah disetujui ("OK"), preview dikirim |
-| Ep. 07: upload kit + render final + cover | ✅ final 1080x1920 (50 MB) + cover (frame t=26.5, rangka melengkung kena angin) dikirim. **Siap upload** |
+| Ep. 07: upload kit + render final + cover | ✅ final 1080x1920 (50 MB) + cover (frame t=26.5, rangka melengkung kena angin) dikirim. **TAYANG** |
 | Aset baru: gedung rangka baja bergoyang | ✅ `engine/tower.js` (`createTower`: rangka, pengaku silang, inti beton, kaca kotak/bertangga, goyangan geser per lantai) |
 | Ep. 08 Candi tanpa semen: naskah + cek fakta + audio + animasi | ✅ `episodes/08-candi/` (73,7 dtk), naskah disetujui ("OK"), preview dikirim |
-| Ep. 08: upload kit + render final + cover | ✅ final 1080x1920 + cover (frame t=1.5, candi 3 teras + gapura) dikirim. **Siap upload** |
+| Ep. 08: upload kit + render final + cover | ✅ final 1080x1920 + cover (frame t=1.5, candi 3 teras + gapura) dikirim. **TAYANG** |
 | Ep. 09 Rel kereta: naskah + cek fakta + audio + animasi | ✅ `episodes/09-rel-kereta/` (72,5 dtk), naskah disetujui ("ok"), preview dikirim |
 | Ep. 09: upload kit + render final + cover | ✅ final 1080x1920 + cover (frame t=34.8, rel melengkung) dikirim. **Siap upload** |
 | Aset baru: kereta | ✅ `engine/train.js` (`createTrain`: lokomotif, gerbong datar & boks, `place(x,{yAt,zAt,bob,roll})`, `top(i)`) |
@@ -50,7 +50,7 @@ _Update file ini di setiap PR. Paling baru di atas._
 
 > **Serah-terima sesi 5:** lihat bagian "Serah-terima akhir sesi 5" di paling bawah `KONTEKS.md` (alur kerja, saldo KIE, jebakan teknis).
 
-> Jadwal target: **posting harian** jam 18.00–19.00 WIB. Ep. 01–06 sudah tayang (dikonfirmasi pemilik, sesi 5). **Stok siap upload: ep. 07, 08, 09** (sesi 5).
+> Jadwal target: **posting harian** jam 18.00–19.00 WIB. Ep. 01–08 sudah tayang (dikonfirmasi pemilik, sesi 6, 13 Des 2026). **Stok siap upload: hanya ep. 09** → di bawah aturan stok ≥3, perlu produksi ep. 10–11.
 
 1. ✅ Ep. 02 & 03 sudah diunggah pemilik.
 2. ✅ Komentar request "Buat jembatan" dibalas. Nama penonton **tidak** ditampilkan di video.
@@ -80,6 +80,7 @@ _Update file ini di setiap PR. Paling baru di atas._
 
 ### 2026-12-13: Skill tambahan (sesi 6)
 - Dipasang di `.claude/skills/`: `motion-design-studio` (unggahan pemilik) + 14 skill `remotion-*` dari `remotion-dev/skills`. Library lain dari daftar pemilik (motion-canvas, manim, lottie-web, konva, blender, dll.) **tidak** dipasang: bukan skill, pasang per kebutuhan.
+- Status dari pemilik: terakhir diposting ep. 08 (ep. 01–08 tayang). Stok tinggal ep. 09.
 - Ep. 10 belum dimulai.
 
 ### 2026-11-28: Serah-terima sesi 5

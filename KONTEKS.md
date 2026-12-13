@@ -340,3 +340,8 @@ node tools/cover.mjs out/09-rel-kereta-t34_8.png "Bikin rel|*kereta*?" "Bisa ngg
 - Aset baru sesi 5: `engine/tower.js` (gedung bergoyang, kaca bertangga), `engine/train.js` (kereta).
 - `audio-asli.mp3` (sebelum dipangkas) & `out/` memang tidak di-commit (.gitignore). Video bisa dirender ulang dari repo.
 - Pertanyaan terbuka lama: handle YouTube final belum pernah dicatat.
+
+## Update sesi 6 (13 Des 2026)
+
+- Ep. 01–08 **tayang**. Ep. 09 Rel kereta siap upload (stok tinggal 1).
+- Skill tambahan di `.claude/skills/` (PR #8).
