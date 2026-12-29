@@ -44,7 +44,9 @@ _Update file ini di setiap PR. Paling baru di atas._
 | Ep. 09 Rel kereta: naskah + cek fakta + audio + animasi | ✅ `episodes/09-rel-kereta/` (72,5 dtk), naskah disetujui ("ok"), preview dikirim |
 | Ep. 09: upload kit + render final + cover | ✅ final 1080x1920 + cover (frame t=34.8, rel melengkung) dikirim. **Siap upload** |
 | Aset baru: kereta | ✅ `engine/train.js` (`createTrain`: lokomotif, gerbong datar & boks, `place(x,{yAt,zAt,bob,roll})`, `top(i)`) |
-| Ep. 10 dst | ⬜ antrean di `IDE-VIDEO.md` |
+| Plan enhancement visual v2 + megaprompt ep. 10 | ✅ `rencana/PLAN-ENHANCEMENT.md`, `rencana/MEGAPROMPT-EP10.md` (audit + 10 keputusan pemilik, 30 Des 2026) |
+| Ep. 10 Kapal besi mengapung (pilot resep v2) | ⬜ antrean build: eksekusi tahap 0–7 di `rencana/PLAN-ENHANCEMENT.md` |
+| Ep. 11 dst | ⬜ antrean di `IDE-VIDEO.md` |
 
 ## Langkah berikutnya
 
@@ -77,6 +79,11 @@ _Update file ini di setiap PR. Paling baru di atas._
 - Narasi dibaca satu tarikan; bagian Situ Gintung belum dibuat lebih pelan (TTS satu task). Bisa dipecah jadi beberapa task kalau perlu.
 
 ## Log
+
+### 2026-12-30: Plan enhancement visual v2 + megaprompt ep. 10
+- Audit engine/pipeline origin/main + riset 9 teknik visual (procedural geometry, shadow mapping, procedural texture, normal mapping, weathering, instancing, fog, color grading, planar reflection). Gap terbesar: tekstur prosedural (baru 2 CanvasTexture), color grading (NoToneMapping), refleksi air (belum ada).
+- 10 keputusan pemilik: lompatan gaya sinematik; tone mapping sinematik di renderer (ACES vs AgX via still); tetap Three.js 0.170; air envMap prosedural + foam (tanpa Reflector); EffectComposer + bloom tipis + SMAA (gerbang benchmark); SFX prosedural + loudnorm -14 LUFS (tanpa musik); uji llvmpipe/lavapipe dulu; pilot ep. 10; ep. 10 = Kapal besi mengapung; bump kasar selektif + weathering tekstur.
+- Hasil: `rencana/PLAN-ENHANCEMENT.md` (tahap 0–7, gerbang benchmark preview ≤±6 mnt / final ≤±15 mnt) + `rencana/MEGAPROMPT-EP10.md` (copy-paste sesi coding). Stok ep. 07–09 tidak disentuh sampai tahap 7.
 
 ### 2026-11-28: Serah-terima sesi 5
 - PR #7 (ep. 09) di-merge atas permintaan pemilik (sesi akan dihapus). Catatan serah-terima lengkap di `KONTEKS.md`. Stok siap upload: ep. 07, 08, 09.
